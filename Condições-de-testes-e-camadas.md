@@ -10095,46 +10095,4 @@ div.WordSection1
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
 table.MsoTableGrid
-	{mso-style-name:"Tabela com grade";
-	mso-tstyle-rowband-size:0;
-	mso-tstyle-colband-size:0;
-	mso-style-priority:59;
-	mso-style-unhide:no;
-	border:solid windowtext 1.0pt;
-	mso-border-alt:solid windowtext .5pt;
-	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
-	mso-border-insideh:.5pt solid windowtext;
-	mso-border-insidev:.5pt solid windowtext;
-	mso-para-margin:0cm;
-	mso-pagination:widow-orphan;
-	font-size:12.0pt;
-	font-family:"Aptos",sans-serif;
-	mso-ascii-font-family:Aptos;
-	mso-ascii-theme-font:minor-latin;
-	mso-hansi-font-family:Aptos;
-	mso-hansi-theme-font:minor-latin;
-	mso-font-kerning:1.0pt;
-	mso-ligatures:standardcontextual;
-	mso-fareast-language:EN-US;}
-</style>
-<![endif]-->
-</head>
-
-<body lang=PT-BR style='tab-interval:35.4pt;word-wrap:break-word'>
-<!--StartFragment-->
-
-
-ID | Condição | Resultado Esperado | Camada
--- | -- | -- | --
-1 | Usuário   autenticado envia avaliação válida ( nota 1 a 5) para uma receita existente | Código 201; Avaliação   registrada | API
-2 | Usuário   autenticado envia avaliação inválida (ex: nota 0 ou 6, ou formato incorreto) | Código 400;   Nota inválida. Deve ser um valor entre 1 e 5 | API
-3 | Usuário   autenticado tenta avaliar a mesma receita mais de uma vez | Código 400;   Você já avaliou esta receita | API
-4 | Usuário   autenticado tenta avaliar uma receita inexistente | Código 404;   Receita não encontrada | API
-
-
-
-<!--EndFragment-->
-</body>
-
-</html>
-
+	
