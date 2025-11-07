@@ -1,8 +1,6 @@
 
   
-</head>
-<body>
-  <h1>Plano de Testes Não Funcionais — API de Receitas</h1>
+
 
   <table>
     <thead>
