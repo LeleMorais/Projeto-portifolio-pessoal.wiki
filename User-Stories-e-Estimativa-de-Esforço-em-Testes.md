@@ -1,6 +1,5 @@
-**User Stories e Estimativa de Esforço em Testes**
 
-Com base nos requisitos funcionais identificados foram criados Épicos principais. Cada épico foi desdobrado em User Stories específicos.
+Com base nos requisitos funcionais identificados foram criados User Stories específicos.
   
 
 
